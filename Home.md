@@ -3,4 +3,5 @@
 `class Spaceship`
 
 `System.out.println("Hello Nata")`
+
 `end`
